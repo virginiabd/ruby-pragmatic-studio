@@ -1,6 +1,10 @@
+require_relative "rankable"
+
 class Movie
-  attr_accessor :title
-  attr_reader :rank, :snacks_eaten
+  include Rankable
+
+  attr_accessor :title, :rank
+  attr_reader :snacks_eaten
 
   def initialize(title, rank = 5)
     @title = title.capitalize
@@ -14,14 +18,6 @@ class Movie
 
   def to_s
     "#{@title} has a rank of #{@rank}."
-  end
-
-  def thumbs_up
-    @rank += 1
-  end
-
-  def thumbs_down
-    @rank -= 1
   end
 
   def total_snack_price
