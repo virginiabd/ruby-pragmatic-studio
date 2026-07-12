@@ -1,6 +1,10 @@
+require_relative "playable"
+
 class Player
-  attr_accessor :name
-  attr_reader :health, :found_treasures
+  include Playable
+
+  attr_accessor :name, :health
+  attr_reader :found_treasures
 
   def initialize(name, health = 100)
     @name = name.capitalize
@@ -18,14 +22,6 @@ class Player
 
   def to_s
     "I'm #{@name} with a health = #{@health}, points = #{points}, and a score = #{score}."
-  end
-
-  def drain
-    @health -= 10
-  end
-
-  def boost
-    @health += 15
   end
 
   # Virtual attribute, no need for another instance variable ("@score")
