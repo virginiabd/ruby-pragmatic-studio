@@ -37,14 +37,14 @@ module Flicks
       "#{@title},#{@rank}"
     end
   end
-end
 
-if __FILE__ == $0
-  movie = Movie.new("Star Wars", 10)
-  puts movie.title
-  puts movie.rank
-  movie.thumbs_up
-  puts movie.rank
-  movie.thumbs_down
-  puts movie.rank
+  if __FILE__ == $0
+    movie = Movie.new("Star Wars", 10)
+    puts movie.title
+    puts movie.rank
+    movie.thumbs_up
+    puts movie.rank
+    movie.thumbs_down
+    puts movie.rank
+  end
 end

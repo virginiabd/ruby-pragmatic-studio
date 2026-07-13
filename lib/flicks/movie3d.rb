@@ -16,18 +16,18 @@ module Flicks
       @wow_factor.times { super }
     end
   end
-end
 
-if __FILE__ == $0
-  movie3d = Movie3D.new("godzilla", 7, 10)
+  if __FILE__ == $0
+    movie3d = Movie3D.new("godzilla", 7, 10)
 
-  puts movie3d.title
-  puts movie3d.rank
+    puts movie3d.title
+    puts movie3d.rank
 
-  movie3d.show_effect
+    movie3d.show_effect
 
-  movie3d.thumbs_up
+    movie3d.thumbs_up
 
-  puts Movie3D.superclass
-  p Movie3D.ancestors
+    puts Movie3D.superclass
+    p Movie3D.ancestors
+  end
 end
