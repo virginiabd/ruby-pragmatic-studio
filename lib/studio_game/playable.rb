@@ -1,11 +1,12 @@
-module Playable
+module StudioGame
+  module Playable
 
-  def drain
-    self.health -= 10
+    def drain
+      self.health -= 10
+    end
+
+    def boost
+      self.health += 15
+    end
   end
-
-  def boost
-    self.health += 15
-  end
-
 end

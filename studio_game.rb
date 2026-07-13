@@ -3,25 +3,21 @@ require_relative "lib/studio_game/clumsy_player"
 require_relative "lib/studio_game/player"
 require_relative "lib/studio_game/game"
 
-player_1 = Player.new("finn", health = 60)
-player_2 = Player.new("lucy", health = 90)
-player_3 = Player.new("jase")
-player_4 = Player.new("alex", health = 125)
+player_1 = StudioGame::Player.new("finn", health = 60)
+player_2 = StudioGame::Player.new("lucy", health = 90)
+player_3 = StudioGame::Player.new("jase")
+player_4 = StudioGame::Player.new("alex", health = 125)
 
-game = Game.new("Winner Takes All")
-# game.add_player(player_1)
-# game.add_player(player_2)
-# game.add_player(player_3)
-# game.add_player(player_4)
+game = StudioGame::Game.new("Winner Takes All")
 
 players_file = File.join(__dir__, "players.csv")
 
 game.load_players(ARGV.shift || players_file)
 
-clumsy = ClumsyPlayer.new("klutz", 105, 3)
+clumsy = StudioGame::ClumsyPlayer.new("klutz", 105, 3)
 game.add_player(clumsy)
 
-berserker = BerserkPlayer.new("berserker", 50)
+berserker = StudioGame::BerserkPlayer.new("berserker", 50)
 game.add_player(berserker)
 
 loop do
