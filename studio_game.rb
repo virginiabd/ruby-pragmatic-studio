@@ -36,17 +36,3 @@ loop do
 end
 
 game.save_high_scores
-
-# game.play(3)
-# game.print_stats
-
-# player_5 = Player.new("alvin")
-# player_6 = Player.new("simon")
-# player_7 = Player.new("theodore")
-
-# game_2 = Game.new("Chipmunks")
-# game_2.add_player(player_5)
-# game_2.add_player(player_6)
-# game_2.add_player(player_7)
-# game_2.play
-# game_2.print_stats
