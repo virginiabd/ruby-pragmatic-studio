@@ -1,7 +1,9 @@
-require_relative "lib/studio_game/berserk_player"
-require_relative "lib/studio_game/clumsy_player"
-require_relative "lib/studio_game/player"
-require_relative "lib/studio_game/game"
+#!/usr/bin/env ruby
+
+require_relative "../lib/studio_game/berserk_player"
+require_relative "../lib/studio_game/clumsy_player"
+require_relative "../lib/studio_game/player"
+require_relative "../lib/studio_game/game"
 
 player_1 = StudioGame::Player.new("finn", health = 60)
 player_2 = StudioGame::Player.new("lucy", health = 90)
